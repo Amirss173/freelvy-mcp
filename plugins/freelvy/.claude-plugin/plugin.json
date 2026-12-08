@@ -1,0 +1,10 @@
+{
+  "name": "freelvy",
+  "version": "1.0.0",
+  "description": "Find B2B prospects and their verified work emails, prepare campaigns and follow up on replies, from Claude Code. Uses your Freelvy account and credits.",
+  "author": { "name": "Freelvy", "email": "contact@freelvy.com", "url": "https://freelvy.com" },
+  "homepage": "https://freelvy.com/docs",
+  "repository": "https://github.com/Amirss173/freelvy-mcp",
+  "license": "MIT",
+  "keywords": ["prospecting", "sales", "lead generation", "b2b", "email campaigns", "mcp"]
+}

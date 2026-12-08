@@ -1,0 +1,12 @@
+{
+  "name": "freelvy",
+  "description": "Freelvy for Claude Code: find B2B prospects, verified work emails and run email campaigns.",
+  "owner": { "name": "Freelvy", "email": "contact@freelvy.com" },
+  "plugins": [
+    {
+      "name": "freelvy",
+      "source": "./plugins/freelvy",
+      "description": "Freelvy tools (remote MCP server, sign in with your Freelvy account) and a short guide for Claude."
+    }
+  ]
+}

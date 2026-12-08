@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "freelvy": { "type": "http", "url": "https://app.freelvy.com/mcp" }
+  }
+}
